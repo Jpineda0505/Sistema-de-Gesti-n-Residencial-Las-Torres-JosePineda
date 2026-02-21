@@ -1,0 +1,14 @@
+C:\Users\usuar\source\repos\Sistema de Gestión Residencial\Sistema de Gestión Residencial\bin\Debug\net10.0\Sistema de Gestión Residencial.exe
+C:\Users\usuar\source\repos\Sistema de Gestión Residencial\Sistema de Gestión Residencial\bin\Debug\net10.0\Sistema de Gestión Residencial.deps.json
+C:\Users\usuar\source\repos\Sistema de Gestión Residencial\Sistema de Gestión Residencial\bin\Debug\net10.0\Sistema de Gestión Residencial.runtimeconfig.json
+C:\Users\usuar\source\repos\Sistema de Gestión Residencial\Sistema de Gestión Residencial\bin\Debug\net10.0\Sistema de Gestión Residencial.dll
+C:\Users\usuar\source\repos\Sistema de Gestión Residencial\Sistema de Gestión Residencial\bin\Debug\net10.0\Sistema de Gestión Residencial.pdb
+C:\Users\usuar\source\repos\Sistema de Gestión Residencial\Sistema de Gestión Residencial\obj\Debug\net10.0\Sistema de Gestión Residencial.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\usuar\source\repos\Sistema de Gestión Residencial\Sistema de Gestión Residencial\obj\Debug\net10.0\Sistema de Gestión Residencial.AssemblyInfoInputs.cache
+C:\Users\usuar\source\repos\Sistema de Gestión Residencial\Sistema de Gestión Residencial\obj\Debug\net10.0\Sistema de Gestión Residencial.AssemblyInfo.cs
+C:\Users\usuar\source\repos\Sistema de Gestión Residencial\Sistema de Gestión Residencial\obj\Debug\net10.0\Sistema de Gestión Residencial.csproj.CoreCompileInputs.cache
+C:\Users\usuar\source\repos\Sistema de Gestión Residencial\Sistema de Gestión Residencial\obj\Debug\net10.0\Sistema de Gestión Residencial.dll
+C:\Users\usuar\source\repos\Sistema de Gestión Residencial\Sistema de Gestión Residencial\obj\Debug\net10.0\refint\Sistema de Gestión Residencial.dll
+C:\Users\usuar\source\repos\Sistema de Gestión Residencial\Sistema de Gestión Residencial\obj\Debug\net10.0\Sistema de Gestión Residencial.pdb
+C:\Users\usuar\source\repos\Sistema de Gestión Residencial\Sistema de Gestión Residencial\obj\Debug\net10.0\Sistema de Gestión Residencial.genruntimeconfig.cache
+C:\Users\usuar\source\repos\Sistema de Gestión Residencial\Sistema de Gestión Residencial\obj\Debug\net10.0\ref\Sistema de Gestión Residencial.dll
